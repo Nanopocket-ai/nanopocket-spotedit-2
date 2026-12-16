@@ -4,7 +4,7 @@
 
 ### Describe the change, or show it with a picture. Only the spot you name changes, and your photo comes back at its own size.
 
-[![Try SpotEdit 2.0](https://img.shields.io/badge/Try_SpotEdit_2.0-ff3d7f?style=for-the-badge)](https://nanopocket.ai/image-edit) [![Open the editor](https://img.shields.io/badge/Open_the_editor-5b6cff?style=for-the-badge)](https://nanopocket.ai/image-edit#edit-photo) [![Virtual try-on with SpotEdit 2.0](https://img.shields.io/badge/Virtual_try--on_with_SpotEdit_2.0-5b6cff?style=for-the-badge)](https://nanopocket.ai/free-virtual-try-on) [![SpotEdit 1.0 (still available)](https://img.shields.io/badge/SpotEdit_1.0_%28still_available%29-5b6cff?style=for-the-badge)](https://nanopocket.ai/spotedit-1) [![NanoPocket Website](https://img.shields.io/badge/NanoPocket_Website-111827?style=for-the-badge)](https://nanopocket.ai) [![Watch on YouTube](https://img.shields.io/badge/Watch_on_YouTube-ff0000?style=for-the-badge)](https://youtu.be/S2M9QUpwI_0)
+[![Try SpotEdit 2.0](https://img.shields.io/badge/Try_SpotEdit_2.0-ff3d7f?style=for-the-badge)](https://nanopocket.ai/image-edit) [![Open the editor](https://img.shields.io/badge/Open_the_editor-5b6cff?style=for-the-badge)](https://nanopocket.ai/image-edit#edit-photo) [![Virtual try-on with SpotEdit 2.0](https://img.shields.io/badge/Virtual_try--on_with_SpotEdit_2.0-5b6cff?style=for-the-badge)](https://nanopocket.ai/free-virtual-try-on) [![One photo, 82 edits (Short)](https://img.shields.io/badge/One_photo%2C_82_edits_%28Short%29-5b6cff?style=for-the-badge)](https://youtube.com/shorts/qR90ma4a0yE) [![SpotEdit 1.0 (still available)](https://img.shields.io/badge/SpotEdit_1.0_%28still_available%29-5b6cff?style=for-the-badge)](https://nanopocket.ai/spotedit-1) [![NanoPocket Website](https://img.shields.io/badge/NanoPocket_Website-111827?style=for-the-badge)](https://nanopocket.ai) [![Watch on YouTube](https://img.shields.io/badge/Watch_on_YouTube-ff0000?style=for-the-badge)](https://youtu.be/S2M9QUpwI_0)
 
 </div>
 
@@ -33,6 +33,7 @@ SpotEdit 2.0 is NanoPocket's AI photo editor, rebuilt for speed. Pick an editor 
 - **Try SpotEdit 2.0: [nanopocket.ai/image-edit](https://nanopocket.ai/image-edit)**
 - **Open the editor: [nanopocket.ai/image-edit#edit-photo](https://nanopocket.ai/image-edit#edit-photo)**
 - **Virtual try-on with SpotEdit 2.0: [nanopocket.ai/free-virtual-try-on](https://nanopocket.ai/free-virtual-try-on)**
+- **One photo, 82 edits (Short): [youtube.com/shorts/qR90ma4a0yE](https://youtube.com/shorts/qR90ma4a0yE)**
 - **SpotEdit 1.0 (still available): [nanopocket.ai/spotedit-1](https://nanopocket.ai/spotedit-1)**
 
 ## 🖼 Highlights
