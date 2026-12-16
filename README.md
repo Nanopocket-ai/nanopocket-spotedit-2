@@ -4,15 +4,15 @@
 
 ### Describe the change, or show it with a picture. Only the spot you name changes, and your photo comes back at its own size.
 
-[![Try SpotEdit 2.0](https://img.shields.io/badge/Try_SpotEdit_2.0-ff3d7f?style=for-the-badge)](https://nanopocket.ai/image-edit) [![Open the editor](https://img.shields.io/badge/Open_the_editor-5b6cff?style=for-the-badge)](https://nanopocket.ai/image-edit#edit-photo) [![Virtual try-on with SpotEdit 2.0](https://img.shields.io/badge/Virtual_try--on_with_SpotEdit_2.0-5b6cff?style=for-the-badge)](https://nanopocket.ai/free-virtual-try-on) [![SpotEdit 1.0 (still available)](https://img.shields.io/badge/SpotEdit_1.0_%28still_available%29-5b6cff?style=for-the-badge)](https://nanopocket.ai/spotedit-1) [![NanoPocket Website](https://img.shields.io/badge/NanoPocket_Website-111827?style=for-the-badge)](https://nanopocket.ai)
+[![Try SpotEdit 2.0](https://img.shields.io/badge/Try_SpotEdit_2.0-ff3d7f?style=for-the-badge)](https://nanopocket.ai/image-edit) [![Open the editor](https://img.shields.io/badge/Open_the_editor-5b6cff?style=for-the-badge)](https://nanopocket.ai/image-edit#edit-photo) [![Virtual try-on with SpotEdit 2.0](https://img.shields.io/badge/Virtual_try--on_with_SpotEdit_2.0-5b6cff?style=for-the-badge)](https://nanopocket.ai/free-virtual-try-on) [![SpotEdit 1.0 (still available)](https://img.shields.io/badge/SpotEdit_1.0_%28still_available%29-5b6cff?style=for-the-badge)](https://nanopocket.ai/spotedit-1) [![NanoPocket Website](https://img.shields.io/badge/NanoPocket_Website-111827?style=for-the-badge)](https://nanopocket.ai) [![Watch on YouTube](https://img.shields.io/badge/Watch_on_YouTube-ff0000?style=for-the-badge)](https://youtu.be/S2M9QUpwI_0)
 
 </div>
 
 ## 🎬 Demo video
 
-[![SpotEdit 2.0 – Change Anything in a Photo, in About 10 Seconds demo](thumbnail.jpg)](video.mp4)
+[![SpotEdit 2.0 – Change Anything in a Photo, in About 10 Seconds demo](thumbnail.jpg)](https://youtu.be/S2M9QUpwI_0)
 
-▶️ **[Watch the demo video](video.mp4)**
+▶️ **[Watch on YouTube](https://youtu.be/S2M9QUpwI_0)**
 
 ## ✨ About SpotEdit 2.0
 
